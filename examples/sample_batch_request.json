@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "visit_date": "2021-06-15",
+      "visit_time": "12:30:00",
+      "visit_number": 2,
+      "utm_source": "bByPQxmDaMXgpHeypKSM",
+      "utm_medium": "referral",
+      "utm_campaign": "LTuZkdKfxRGVceoWkVyg",
+      "utm_adcontent": "JNHcPlZPxEMWDnRiyoBf",
+      "utm_keyword": "IGUCNvHIlfHpROGcICit",
+      "device_category": "mobile",
+      "device_os": "Android",
+      "device_brand": "Samsung",
+      "device_screen_resolution": "412x915",
+      "device_browser": "Chrome",
+      "geo_country": "Russia",
+      "geo_city": "Kazan"
+    },
+    {
+      "visit_date": "2021-11-20",
+      "visit_time": "22:10:00",
+      "visit_number": 1,
+      "utm_source": "other",
+      "utm_medium": "organic",
+      "utm_campaign": "TmThBvoCcwkCZZUWACYq",
+      "utm_adcontent": "other",
+      "utm_keyword": "other",
+      "device_category": "tablet",
+      "device_os": "iOS",
+      "device_brand": "Apple",
+      "device_screen_resolution": "360x640",
+      "device_browser": "Safari (in-app)",
+      "geo_country": "Russia",
+      "geo_city": "(not set)"
+    }
+  ]
+}

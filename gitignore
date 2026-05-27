@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+ga_sessions.csv
+ga_hits.csv
+hits_agg.csv
+data/
+
+.DS_Store
+Thumbs.db

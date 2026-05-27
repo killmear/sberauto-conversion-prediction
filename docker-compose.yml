@@ -1,0 +1,10 @@
+services:
+  sberauto-api:
+    build: .
+    container_name: sberauto-conversion-api
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_PATH: models/model.pkl
+    volumes:
+      - ./models:/app/models:ro
